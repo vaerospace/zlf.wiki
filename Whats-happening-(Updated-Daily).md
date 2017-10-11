@@ -10,8 +10,8 @@ Welcome to the zlf wiki!
   <li>so dot numbers build the flag conditiom for our next upzip or unzip </li>
   <li>to save time and speed up the system a dot flag called multiply the next digit factor for repeats speeds things up<li>
     <li> n1  (as is most of the code is now decremented   (shit happens  and will again) </li>
-   <li>  5 dotor so chars for hex table lookup
-    <br> hex code is1 car 
+   <li>  5 dot or "Flags Digits" for hex table lookup
+    <br> hex code one car (speeds up table lookup)
     <br> hex code two car
     <br>hex code all digits 
     <br>hex fist char is alphanumeric 
