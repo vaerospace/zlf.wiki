@@ -18,7 +18,8 @@ Welcome to the zlf wiki!
     <br>hex second har is alphanumeric
     <br>hex code both aplphanumeric happens from code 170 AA hex
      <br> 170	252	AA	10101010	ª	&#170;	&ordf;	Feminine ordinal indicator
-    is not a dot char we read we read flags flags are implemented on main stack before char and save time if in checking if no flagging was required and are done in upzip </li>
+    <br>
+    is not a dot char we read we read flags flags are implemented on main stack before char and save time if in   <br> checking if no flagging was required and are done in upzip </li>
 </ul>
 
 
