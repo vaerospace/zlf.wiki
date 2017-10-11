@@ -10,8 +10,16 @@ Welcome to the zlf wiki!
   <li>so dot numbers build the flag conditiom for our next upzip or unzip </li>
   <li>to save time and speed up the system a dot flag called multiply the next digit factor for repeats speeds things up<li>
     <li> n1  (as is most of the code is now decremented   (shit happens  and will again) </li>
-   <li>  5 dots char for  state system hex 1 car nex two car   all digit hex fist is alphanum hex second is alphanum
+   <li>  5 dotor so chars for hex table lookup
+    <br> hex code is1 car 
+    <br> hex code two car
+    <br>hex code all digits 
+    <br>hex fist char is alphanumeric 
+    <br>hex second har is alphanumeric
+    <br>hex code both aplphanumeric happens from code 170 AA hex
+     <br> 170	252	AA	10101010	ª	&#170;	&ordf;	Feminine ordinal indicator
     is not a dot char we read we read flags flags are implemented on main stack before char and save time if in checking if no flagging was required and are done in upzip </li>
+</ul>
 
 
 
