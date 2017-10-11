@@ -19,7 +19,7 @@ Welcome to the zlf wiki!
     <br>hex code both aplphanumeric happens from code 170 AA hex
      <br> 170	252	AA	10101010	ª	&#170;	&ordf;	Feminine ordinal indicator
     <br>
-    is not a dot char we read we read flags flags are implemented on main stack before char and save time if in   <br> checking if no flagging was required and are done in upzip </li>
+    is not a dot char we read we read flags <br>flags are implemented on main stack before char and save time<   <br> and provide major speedup  </li>
 </ul>
 
 
