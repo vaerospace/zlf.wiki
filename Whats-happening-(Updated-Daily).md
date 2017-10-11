@@ -15,7 +15,7 @@ Welcome to the zlf wiki!
     <br> hex code two car
     <br>hex code all digits 
     <br>hex fist char is alphanumeric 
-    <br>hex second har is alphanumeric
+    <br>hex second char is alphanumeric
     <br>hex code both aplphanumeric happens from code 170 AA hex
      <br> 170	252	AA	10101010	ª	&#170;	&ordf;	Feminine ordinal indicator
     <br>
