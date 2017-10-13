@@ -18,36 +18,36 @@ needs buildvaeromanual.f </p>
  \ cursp ... result not S2   xor result with SP >>> = SPP spp xor so for new S2<br><br><br>
 
 
- cr     axa @ axb @  xor 0=  if  ." it's a zero @ 1" cr<br>
+ cr<br>     axa @ axb @  xor 0=  if  ." it's a zero @ 1" cr<br>
        else    ." its 1"   cr<br>
-       then
+       then<br>
       bxa @ bxb @  xor 0=  if  ." it's a zero @ 2 " cr<br>
       else   ." its 2"   cr<br>
-       then
+       then<br>
     cxa @ cxb @  xor 0=  if   ." it's a zero @ 3" cr<br>
      else    ." its 3"   cr<br>
-      then
+      then<br>
     dxa @ dxb @  xor 0=  if   ." it's a zero @ 4" cr<br>
     else    ." its 4"  cr<br>
-      then
+      then<br>
     exa @ exb @  xor 0=  if   ." it's a zero @ 5" cr<br>
     else   ." its 5"  cr<br>
-    then
+    then<br>
     fxa @ fxb @  xor 0=  if  ." it's a zero @ 6" cr<br>
     else   ." its 6"  cr<br>
-     then
+     then<br>
    gxa @ gxb @  xor 0=  if  ." it's a zero @ 7" cr
      else    ." its 7"  cr<br>
-     then
+     then<br>
     hxa @ hxb @  xor 0=  if ." it's a zero @ 8" cr<br>
     else    ." its a 8"  cr<br>
-    then
+    then<br>
    ixa @ ixb @  xor 0=  if  ." it's a zero @ 9" cr
    else   ." its 9"   cr<br>
-   then
+   then<br>
    jxa @ jxb @  xor 0=  if  ." it's a zero @ 10" cr<br>
    else  ." its 0"   cr<br><br>
-   then  ;<br><br><br><br>
+   then <br> ;<br><br><br><br>
 
 
 \ cnn<br><br>
