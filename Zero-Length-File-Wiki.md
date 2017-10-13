@@ -15,39 +15,40 @@ needs buildvaeromanual.f </p>
 \ compare axa to axb<br>
 # : cnn  
 \ checks for spp  . will also createnew S2 once result is zored with current SP<br><br>
-         \ cursp ... result not S2   xor result with SP >>> = SPP spp xor so for new S2<br><br><br>
+ \ cursp ... result not S2   xor result with SP >>> = SPP spp xor so for new S2<br><br><br>
 
 
-              cr               axa @ axb @  xor 0=  if  ." it's a zero @ 1" cr<br>
-                                             else    ." its 1"   cr<br>
-                                                 then
-                                 bxa @ bxb @  xor 0=  if  ." it's a zero @ 2 " cr<br>
-                                               else   ." its 2"   cr<br>
-                                                    then
-                                    cxa @ cxb @  xor 0=  if   ." it's a zero @ 3" cr<br>
-                                                 else    ." its 3"   cr<br>
-                                                        then
-                                        dxa @ dxb @  xor 0=  if   ." it's a zero @ 4" cr<br>
-                                                   else    ." its 4"  cr<br>
-                                                            then
-                                           exa @ exb @  xor 0=  if   ." it's a zero @ 5" cr<br>
-                                                      else   ." its 5"  cr<br>
-                                                                 then
-                                              fxa @ fxb @  xor 0=  if  ." it's a zero @ 6" cr<br>
-                                                         else   ." its 6"  cr<br>
-                                                                    then
-                                                 gxa @ gxb @  xor 0=  if  ." it's a zero @ 7" cr
-                                                           else    ." its 7"  cr<br>
-                                                                        then
-                                                     hxa @ hxb @  xor 0=  if ." it's a zero @ 8" cr<br>
-                                                              else    ." its a 8"  cr<br>
-                                                                           then
-                                                        ixa @ ixb @  xor 0=  if  ." it's a zero @ 9" cr
-                                                                 else   ." its 9"   cr<br>
-                                                                                then
-                                                             jxa @ jxb @  xor 0=  if  ." it's a zero @ 10" cr<br>
-                                                                    else  ." its 0"   cr<br><br>
-                                                                                       then  ;<br><br><br><br>
+ cr     axa @ axb @  xor 0=  if  ." it's a zero @ 1" cr<br>
+       else    ." its 1"   cr<br>
+       then
+      bxa @ bxb @  xor 0=  if  ." it's a zero @ 2 " cr<br>
+      else   ." its 2"   cr<br>
+       then
+    cxa @ cxb @  xor 0=  if   ." it's a zero @ 3" cr<br>
+     else    ." its 3"   cr<br>
+      then
+    dxa @ dxb @  xor 0=  if   ." it's a zero @ 4" cr<br>
+    else    ." its 4"  cr<br>
+      then
+    exa @ exb @  xor 0=  if   ." it's a zero @ 5" cr<br>
+    else   ." its 5"  cr<br>
+    then
+    fxa @ fxb @  xor 0=  if  ." it's a zero @ 6" cr<br>
+    else   ." its 6"  cr<br>
+     then
+   gxa @ gxb @  xor 0=  if  ." it's a zero @ 7" cr
+     else    ." its 7"  cr<br>
+     then
+    hxa @ hxb @  xor 0=  if ." it's a zero @ 8" cr<br>
+    else    ." its a 8"  cr<br>
+    then
+   ixa @ ixb @  xor 0=  if  ." it's a zero @ 9" cr
+   else   ." its 9"   cr<br>
+   then
+   jxa @ jxb @  xor 0=  if  ." it's a zero @ 10" cr<br>
+   else  ." its 0"   cr<br><br>
+   then  ;<br><br><br><br>
+
 
 \ cnn<br><br>
 \ it's a zero @ 1<br>
@@ -62,7 +63,8 @@ needs buildvaeromanual.f </p>
 \  its 0   <<<<<<<<<<     **** yip this is our previous number so bang it onto spp and do it again***<br>
 \                      spp can only be the result of a    9 zero +1  number          ***number other results are not<br> possible !!! ***<br>
 \ ok<br>
-\ doxx 0 1 1 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0<br><br>
+\ doxx<br><br>
+       0 1 1 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0<br><br>
 \      0 1 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0<br><br>
 \      0 1 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0<br><br>
 \      0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0<br><br>
