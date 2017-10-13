@@ -1,16 +1,16 @@
 # Welcome to the zlf wiki! 
-\ find SPP ---  compare digits against sp s1  ---  axa  axb xor
-\  zero+1 numbers    its so simple !!!!
-\ a stack result can only be all zeros and a one  so finding the number that created S1 or SP is trivial
-\ as we prove in this test
-
+<p>\ find SPP ---  compare digits against sp s1  ---  axa  axb xor<br>
+\  zero+1 numbers    its so simple !!!!<br>
+\ a stack result can only be all zeros and a one  so finding the number that created S1 or SP is trivial<br>
+\ as we prove in this test<br><.p>
+<p>
 needs baaall2017.f
 needs testbaall.f
 needs testbaall1.f
 needs amantest.f
 needs letsfindspp.f
 needs letsfinishit.f
-needs buildvaeromanual.f
+needs buildvaeromanual.f </p>
 \ compare axa to axb
 : cnn  \ checks for spp  . will also createnew S2 once result is zored with current SP
          \ cursp ... result not S2   xor result with SP >>> = SPP spp xor so for new S2
