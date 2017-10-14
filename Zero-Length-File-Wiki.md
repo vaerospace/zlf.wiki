@@ -77,8 +77,7 @@ needs buildvaeromanual.f </p>
 \      0 1 1 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0  S1<br><br>
 \      0 1 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0  SP<br><br><br>
 \
-\ : twww  bxx  csp0 cxx csp1 csp0 c22  hxx csp1 csp0 c22 jxx csp1 csp0 c22 ixx ;<br>
-\ : doxx doaero cr doxsa cr doxsb cr doxs2 cr dodx ;<br>
+this page is out of date !!new manual build page later in the day on its way
 
 
 
